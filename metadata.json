@@ -1,0 +1,6 @@
+{
+  "name": "Pokua Driving Test Practice App",
+  "description": "A personal driving test practice app for Pokua that helps her master road signs, understand driving theory, and prepare confidently through unlimited practice questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
